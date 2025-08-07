@@ -1,0 +1,116 @@
+<style>
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            margin:0;
+            padding:0;
+            background-color: #fff8f6;
+        }
+        header{
+            background-color: #ff4c4c;
+            padding: 20px;
+            color:white;
+            text-align:center;
+        }
+        .hero h1{
+            font: size 2.5em;
+            margin-bottom: 10px;
+        }
+        .hero p{
+            font: size 1.2em;
+            margin-bottom: 20px;
+        }
+        .hero{
+            text-align:center;
+            padding:50px 20px;
+            background-color: #fff8f6;
+        }
+        .hero button{
+            padding:10px 20px;
+            font: size 1em;
+            background-color: #ff4c4c;
+            color:white;
+            border:none;
+            border-radius: 7px;
+            cursor:pointer;
+        }
+        .features{
+            display:flex;
+            justify-content: space-around;
+            padding:40px 20px;
+            background-color: #fff;
+    
+        }
+        .feature{
+            text-align:center;
+            width:30%;
+        }
+        footer{
+            text-align:center;
+            padding:20px;
+            background-color: #dad0d0;
+            font: size 0.9em;
+        }
+        .feature{
+            width:80%;
+            margin-bottom: 20px;
+        }
+       .hero button:hover{
+        background-color: green;
+        color:white;
+        opacity:0.7;
+       }
+       nav a{
+        color:white;
+        margin-left:20px;
+        text-decoration: none;
+        font-weight: bold;
+       }
+       nav a:hover{
+        text-decoration: underline;
+        color:blue;
+       }
+       .spinner{
+        display:none;
+        position:relative;
+        margin:20px;
+        width:40px;
+        height:40px;
+        }
+        .spinner div{
+            width:12px;
+            height:12px;
+            background-color: #ff6f00;
+            margin:4px;
+            border-radius: 50%;
+            position:absolute;
+            animation:spinner 1.2s linear infinite;
+        }
+
+        .spinner div:nth-child(1) {
+            top:0; left:50%; transform:translateX(-50%);
+        }
+        .spinner div:nth-child(2){
+            top:50%; left:100%; transform:translateY(-50%);
+        }
+        .spinner div:nth-child(3){
+            bottom:0; left:50%; transform:translateY(-50%);
+        }
+        .spinner div:nth-child(4){
+            top:50%; left:0; transform:translateY(-50%);
+        }
+        @keyframes spinner{
+            0%, 100%{ transform: scale(1); }
+            50%{ transform: scale(1.5); }
+        }
+        .Notification{
+            opacity:0;
+            transition:opacity 0.5s ease;
+            text-align:center;
+            font-size:18px;
+            color:green;
+            margin-top:20px;
+        }
+        .Notification.show{
+            opacity:1;
+        }
+    </style>

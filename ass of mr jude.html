@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOOD DELIVERING</title>
+    <link rel="stylesheet" href="ass.css">
+    <script src="ass.js"></script>
+</head>
+<body>
+    <header>
+        <h2>QuickBite</h2>
+        <p>your favorite meal delivered fast</p>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">How it works</a>
+            <a href="#">Contact</a>
+            
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hungry</h1>
+        <p>oder now and get hot meals at your door in minutes</p>
+        <button id="btnnote">Order now</button>
+    </section>
+
+    <section class="features">
+        <div class="feature">
+        <h3>fast delivery</h3>
+        <p>  get your food in 30 minutes or less</p>
+            </div>
+
+<div class="feature">
+    <h3> Top Restaurants</h3>
+    <p>Choose from hundreds of local favorites</p>
+</div>
+
+<div class="feature">
+    <h3> Easy payment</h3>
+    <p>pay with card or cash on delivery</p>
+</div>
+
+<div class="spinner" id="spinner">
+    <div></div><div></div><div></div>
+</div>
+
+<div class="Notification" id="Notification">welcome to QuickBite</div>
+
+    </section>
+    <footer> &copy;2025 quickBite. All right reserved.</footer>
+
+    <script>
+        const btn = document.getElementById("btnnote");
+
+        btn.addEventListener("click", function handleStar() {
+            const spinner = document.getElementById('spinner');
+            const Notification=document.getElementById('Notification');
+
+            spinner.style.display='block';
+
+            setTimeout(() => {
+                spinner.style.display='none';
+                notification.classList.add('show');
+
+                setTimeout(() => {
+
+        notification.classList.remove('show');
+                }, 3000);
+            }, 2000);
+        });
+
+        
+    </script>
+</body>
+</html>
